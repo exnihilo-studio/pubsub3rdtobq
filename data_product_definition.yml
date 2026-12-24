@@ -7,3 +7,10 @@ team_google_group: "data_team@adamdataservices.com"
 
 pubsub_source_projects:
   dev: alloydb-test-project-517616
+
+gcp:
+  pubsub_subscriptions:
+    - name: orders
+      table_id: orders_raw
+      topics:
+        dev: projects/alloydb-test-project-517616/topics/test-3rd-party-pubsub-to-bq
