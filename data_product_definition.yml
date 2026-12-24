@@ -1,0 +1,9 @@
+name: Third party Pub/Sub to BigQuery
+short_name: pubsub3rdtobq
+description: A data product that subscribes to a third-party Pub/Sub topic and writes the messages to a BigQuery table.
+github_maintainer_team_slug: "exnihilo-team"
+github_repo_visibility: "public"
+team_google_group: "data_team@adamdataservices.com"
+
+pubsub_source_projects:
+  dev: alloydb-test-project-517616
