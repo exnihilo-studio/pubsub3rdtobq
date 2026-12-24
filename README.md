@@ -1,2 +1,1 @@
-# pubsub3rdtobq
-Repository for pubsub3rdtobq data product
+README file for the token rotation branch.
