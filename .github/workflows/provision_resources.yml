@@ -14,7 +14,7 @@ permissions:
 
 env:
   GENESIS_ACTION_VERSION: v0.17.0
-  GENESIS_VERSION: v0.24.0-feat-pubsub-streaming-bigquery.3
+  GENESIS_VERSION: v0.24.0-feat-pubsub-streaming-bigquery.5
   BUILD_DOCKER_IMAGE: false
 
 jobs:
